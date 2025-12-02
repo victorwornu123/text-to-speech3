@@ -1,0 +1,6 @@
+google
+gtts
+streamlit
+pandas
+PyPDF2
+python-dotenv
